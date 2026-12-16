@@ -32,7 +32,7 @@
   "pain": "The difficulty of automatically detecting, diagnosing, and remediating issues across complex, orchestrated AI agent workflows.",
   "audience": "Organizations scaling resilient, autonomous operations using AI agents.",
   "paySignal": "PagerDuty is the industry standard for organizations scaling resilient, autonomous operations.",
-  "source": "https://weworkremotely.com/remote-jobs/pagerduty-senior-solution-consultant-pubsec?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+  "source": "https://weworkremotely.com/remote-jobs/pagerduty-senior-solution-consultant-pubsec?utm_source=rss\u0026utm_medium=feed\u0026utm_campaign=remote-devops-sysadmin-jobs",
   "niche": "ai-agents"
  },
  {
@@ -63,7 +63,7 @@
   "niche": "ai-agents"
  },
  {
-  "title": "AI Code Security & False Positive Reduction",
+  "title": "AI Code Security \u0026 False Positive Reduction",
   "score": 10,
   "pain": "Security teams face massive backlogs due to false positives when scanning code, slowing down development.",
   "audience": "Software development teams and AppSec teams",
@@ -78,6 +78,24 @@
   "audience": "Hardware buyers and companies building complex systems (satellites, launch vehicles).",
   "paySignal": "Companies are hiring specialized roles (Deployment Strategist) to map data and fix synchronization issues.",
   "source": "https://news.ycombinator.com/item?id=50735983",
+  "niche": "ai-agents"
+ },
+ {
+  "title": "Grant Management System Replacement",
+  "score": 9,
+  "pain": "Grant managers currently use disconnected spreadsheets, emails, and paper-based processes for managing applications, eligibility, and reporting.",
+  "audience": "Grant managers and organizations that award funding (community foundations to central government).",
+  "paySignal": "The platform replaces existing manual processes with a single, secure, configurable system with a full audit trail.",
+  "source": "https://remoteOK.com/remote-jobs/remote-implementation-consultant-valsoft-corporation-1138979",
+  "niche": "finance-smb"
+ },
+ {
+  "title": "AI-Powered Security Orchestration Platform",
+  "score": 9,
+  "pain": "Security Operations Centers (SOCs) spend significant time manually developing security playbooks and integrating disparate security tools.",
+  "audience": "Security Operations Center (SOC) analysts and cybersecurity teams.",
+  "paySignal": "The role focuses on developing and maintaining automated security playbooks and integrating security tools to improve operations.",
+  "source": "https://remoteOK.com/remote-jobs/remote-splunk-soar-engineer-ii-uv-cyber-1138965",
   "niche": "ai-agents"
  },
  {
@@ -122,7 +140,7 @@
   "pain": "Streamlining month-end close operations across global subsidiaries, international cash, and statutory compliance is difficult.",
   "audience": "Global accounting teams and financial operations managers.",
   "paySignal": "The job description explicitly seeks candidates with an 'automation-first mindset' to streamline month-end close.",
-  "source": "https://weworkremotely.com/remote-jobs/sailpoint-senior-accountant?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+  "source": "https://weworkremotely.com/remote-jobs/sailpoint-senior-accountant?utm_source=rss\u0026utm_medium=feed\u0026utm_campaign=remote-customer-support-jobs",
   "niche": "finance-smb"
  },
  {
@@ -131,7 +149,7 @@
   "pain": "Traditional knowledge management systems (like Confluence) are not AI-ready, making it difficult to structure, govern, and enable AI search and agents.",
   "audience": "Enterprise IT departments and knowledge workers.",
   "paySignal": "The role is specifically focused on evolving the platform to be 'AI-ready' and simplifying how people work.",
-  "source": "https://weworkremotely.com/remote-jobs/dropbox-senior-atlassian-cloud-engineer-confluence-ai-enablement?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+  "source": "https://weworkremotely.com/remote-jobs/dropbox-senior-atlassian-cloud-engineer-confluence-ai-enablement?utm_source=rss\u0026utm_medium=feed\u0026utm_campaign=remote-devops-sysadmin-jobs",
   "niche": "ai-agents"
  },
  {
@@ -158,7 +176,7 @@
   "pain": "Underwriting complex Non-QM loan applications requires manually reviewing and analyzing diverse income documentation like K-1s and business tax returns.",
   "audience": "Mortgage underwriters and lending institutions",
   "paySignal": "The need for specialized professionals to handle complex, high-volume, regulated financial analysis.",
-  "source": "https://weworkremotely.com/remote-jobs/acrisure-mortgage-llc-non-qm-underwriter?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+  "source": "https://weworkremotely.com/remote-jobs/acrisure-mortgage-llc-non-qm-underwriter?utm_source=rss\u0026utm_medium=feed\u0026utm_campaign=remote-management-and-finance-jobs",
   "niche": "other"
  },
  {
@@ -167,7 +185,7 @@
   "pain": "Managing global sanctions, PEP, and adverse media screening programs is a high-risk, manual, and complex compliance task.",
   "audience": "Financial institutions and cryptocurrency exchanges operating globally.",
   "paySignal": "The need for dedicated managers to own and automate this critical, high-stakes compliance framework.",
-  "source": "https://weworkremotely.com/remote-jobs/coinbase-screening-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+  "source": "https://weworkremotely.com/remote-jobs/coinbase-screening-manager?utm_source=rss\u0026utm_medium=feed\u0026utm_campaign=remote-back-end-programming-jobs",
   "niche": "finance-smb"
  },
  {
@@ -185,11 +203,11 @@
   "pain": "Teams struggle to see, understand, and act on disparate data wherever it lives across various AI and observability tools.",
   "audience": "Data science teams, ML engineers, and DevOps teams working with AI workloads.",
   "paySignal": "Customers like Anthropic, Bloomberg, and NVIDIA rely on Grafana Labs for this unified visibility.",
-  "source": "https://weworkremotely.com/remote-jobs/grafana-labs-ai-staff-application-security-engineer-sweden-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+  "source": "https://weworkremotely.com/remote-jobs/grafana-labs-ai-staff-application-security-engineer-sweden-remote?utm_source=rss\u0026utm_medium=feed\u0026utm_campaign=remote-devops-sysadmin-jobs",
   "niche": "ai-agents"
  },
  {
-  "title": "AI Detection & Response (AIDR) Platform",
+  "title": "AI Detection \u0026 Response (AIDR) Platform",
   "score": 9,
   "pain": "Organizations need tools to build and ship secure AI capabilities and detection/response pipelines directly into their security operations.",
   "audience": "Security Operations teams and AI development teams.",
@@ -311,7 +329,7 @@
   "pain": "The need to secure passwords, passkeys, infrastructure secrets, and remote connections with role-based enforcement policies.",
   "audience": "Organizations requiring zero-trust security and privileged access management (PAM).",
   "paySignal": "Keeper's platform is trusted by millions and is a leader in the Gartner Magic Quadrant for PAM.",
-  "source": "https://weworkremotely.com/remote-jobs/keeper-security-senior-sales-engineer-emea?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+  "source": "https://weworkremotely.com/remote-jobs/keeper-security-senior-sales-engineer-emea?utm_source=rss\u0026utm_medium=feed\u0026utm_campaign=remote-devops-sysadmin-jobs",
   "niche": "security"
  },
  {
@@ -320,7 +338,7 @@
   "pain": "Investigators struggle to trace illicit activity and connect disparate data points to build comprehensive threat network cases.",
   "audience": "Public and private sector investigators and threat intelligence agencies.",
   "paySignal": "Agencies and businesses rely on TRM to make the world safer and more secure.",
-  "source": "https://weworkremotely.com/remote-jobs/trm-labs-senior-product-manager-data-product-integrations?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+  "source": "https://weworkremotely.com/remote-jobs/trm-labs-senior-product-manager-data-product-integrations?utm_source=rss\u0026utm_medium=feed\u0026utm_campaign=remote-product-jobs",
   "niche": "data"
  },
  {
@@ -356,16 +374,16 @@
   "pain": "Revenue Operations teams struggle to design, build, and scale complex, AI-driven workflows for Go-to-Market strategies.",
   "audience": "RevOps Leaders and Business Automation Teams",
   "paySignal": "The role is explicitly focused on leading how workflows are designed, built, and scaled, implying a need for a dedicated platform.",
-  "source": "https://weworkremotely.com/remote-jobs/twilio-manager-revops-business-automation-ai-workflows-gtm-systems?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+  "source": "https://weworkremotely.com/remote-jobs/twilio-manager-revops-business-automation-ai-workflows-gtm-systems?utm_source=rss\u0026utm_medium=feed\u0026utm_campaign=remote-product-jobs",
   "niche": "ai-agents"
  },
  {
-  "title": "Regulatory Compliance & Financial Close Automation",
+  "title": "Regulatory Compliance \u0026 Financial Close Automation",
   "score": 9,
   "pain": "Financial teams face immense complexity and manual effort in monthly/quarterly closes, reconciliations, and regulatory reporting (SOX, VARA).",
   "audience": "Senior Accountants and Finance Operations",
   "paySignal": "The role requires owning key activities in the close, including reconciliations and regulatory reporting, indicating a need for automation.",
-  "source": "https://weworkremotely.com/remote-jobs/coinbase-senior-accountant?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+  "source": "https://weworkremotely.com/remote-jobs/coinbase-senior-accountant?utm_source=rss\u0026utm_medium=feed\u0026utm_campaign=remote-full-stack-programming-jobs",
   "niche": "finance-smb"
  },
  {
@@ -374,7 +392,7 @@
   "pain": "Securely interconnecting modern infrastructure components like CI/CD pipelines, Kubernetes workloads, and AI agents across environments is complex and often requires human intervention.",
   "audience": "DevOps and Platform teams managing distributed, cloud-native workloads.",
   "paySignal": "The need is driven by the complexity of modern networking (machines talking to machines).",
-  "source": "https://weworkremotely.com/remote-jobs/tailscale-product-manager-workload-connectivity?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+  "source": "https://weworkremotely.com/remote-jobs/tailscale-product-manager-workload-connectivity?utm_source=rss\u0026utm_medium=feed\u0026utm_campaign=remote-product-jobs",
   "niche": "ai-agents"
  },
  {
@@ -432,7 +450,7 @@
   "niche": "devtools"
  },
  {
-  "title": "Bank Bonus Tracker & Optimizer",
+  "title": "Bank Bonus Tracker \u0026 Optimizer",
   "score": 9,
   "pain": "Tracking bank bonuses across numerous affiliate sites and spreadsheets is tedious, inaccurate, and requires constant manual monitoring.",
   "audience": "Individuals seeking financial incentives and users who want to maximize bank bonuses.",
@@ -495,12 +513,12 @@
   "niche": "ai-agents"
  },
  {
-  "title": "AI Opportunity Discovery & Prototyping Platform",
+  "title": "AI Opportunity Discovery \u0026 Prototyping Platform",
   "score": 9,
   "pain": "Businesses struggle to identify high-value AI opportunities, rapidly prototype solutions, and move concepts into production by bridging business needs and AI technology.",
   "audience": "Product Managers, Business Leaders, AI Engineers",
   "paySignal": "The role is explicitly designed to 'identify high-value opportunities for AI, rapidly prototype solutions, and help move successful concepts into production.'",
-  "source": "https://weworkremotely.com/remote-jobs/intermedia-forward-deployed-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+  "source": "https://weworkremotely.com/remote-jobs/intermedia-forward-deployed-engineer?utm_source=rss\u0026utm_medium=feed\u0026utm_campaign=remote-full-stack-programming-jobs",
   "niche": "ai-agents"
  },
  {
@@ -509,7 +527,7 @@
   "pain": "Financial institutions and crypto platforms need scalable, robust compliance frameworks to govern the use of AI agents and meet stringent regulatory obligations.",
   "audience": "Fintech Companies, Crypto Exchanges, Regulatory Teams",
   "paySignal": "Coinbase is building a 'robust, scalable compliance function in support of our Monetary Authority of Singapore (MAS) regulatory obligations' and connecting AI agents with 'clear controls'.",
-  "source": "https://weworkremotely.com/remote-jobs/coinbase-regulatory-compliance-manager?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+  "source": "https://weworkremotely.com/remote-jobs/coinbase-regulatory-compliance-manager?utm_source=rss\u0026utm_medium=feed\u0026utm_campaign=all-other-remote-jobs",
   "niche": "ai-agents"
  },
  {
@@ -684,6 +702,24 @@
   "niche": "ai-agents"
  },
  {
+  "title": "AI-Enhanced Test Case Generation Tool",
+  "score": 8,
+  "pain": "Software testing platforms suffer from maintenance overhead due to flaky tests and the manual effort required for test case generation.",
+  "audience": "Development teams and QA engineers using cloud-based testing platforms.",
+  "paySignal": "The platform pushes boundaries with AI capabilities like smart test case generation, flakiness detection, and auto-healing.",
+  "source": "https://remoteOK.com/remote-jobs/remote-senior-sde-customer-engineering-automation-testing-selenium-pre-sales-post-sales-browserstack-1139002",
+  "niche": "devtools"
+ },
+ {
+  "title": "AI-Native Geometry Processing Tool",
+  "score": 8,
+  "pain": "The process of moving design data reliably from CAD to simulation requires complex, non-robust geometry conversion and meshing algorithms.",
+  "audience": "Engineering simulation workflows, CAE, EDA, and semiconductor design teams.",
+  "paySignal": "The role focuses on building AI-native algorithms and methods that improve robustness and numerical accuracy.",
+  "source": "https://remoteOK.com/remote-jobs/remote-senior-applied-research-scientist-computational-geometry-and-meshing-nvidia-1138992",
+  "niche": "ai-agents"
+ },
+ {
   "title": "Agent-First Unified Interface",
   "score": 8,
   "pain": "Users hate the technical abstraction layers in existing productivity applications and lack deep integration with their AI agents.",
@@ -702,12 +738,12 @@
   "niche": "ai-agents"
  },
  {
-  "title": "International Accounting & GL Automation",
+  "title": "International Accounting \u0026 GL Automation",
   "score": 8,
   "pain": "Maintaining accurate accounting entries, general ledgers, and financial reporting for multiple international client entities is manual and complex.",
   "audience": "Small to mid-sized international accounting firms and financial service providers.",
   "paySignal": "The need for a Junior Client Accounting Manager role implies a high demand for specialized, detailed accounting services.",
-  "source": "https://weworkremotely.com/remote-jobs/flag-theory-junior-client-accounting-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+  "source": "https://weworkremotely.com/remote-jobs/flag-theory-junior-client-accounting-manager?utm_source=rss\u0026utm_medium=feed\u0026utm_campaign=remote-management-and-finance-jobs",
   "niche": "finance-smb"
  },
  {
@@ -716,7 +752,7 @@
   "pain": "Tracking, understanding, and managing the usage and cost of complex infrastructure and AI workloads is challenging.",
   "audience": "DevOps teams, infrastructure engineers, and FinOps practitioners.",
   "paySignal": "The need for a Staff Engineer to build data systems that 'understand and manage infrastructure usage and cost' indicates a market need.",
-  "source": "https://weworkremotely.com/remote-jobs/pinterest-staff-software-engineer-infrastructure-data-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+  "source": "https://weworkremotely.com/remote-jobs/pinterest-staff-software-engineer-infrastructure-data-engineering?utm_source=rss\u0026utm_medium=feed\u0026utm_campaign=remote-product-jobs",
   "niche": "ai-agents"
  },
  {
@@ -734,7 +770,7 @@
   "pain": "Companies struggle to orchestrate procurement across multiple teams, tools, and suppliers to secure necessary resources quickly.",
   "audience": "Enterprise procurement teams and organizations seeking to scale procurement operations.",
   "paySignal": "The existence of an AI platform (Zip) that has already saved billions in spend, indicating high willingness to pay for orchestration.",
-  "source": "https://weworkremotely.com/remote-jobs/zip-senior-solution-engineer-pre-sales?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+  "source": "https://weworkremotely.com/remote-jobs/zip-senior-solution-engineer-pre-sales?utm_source=rss\u0026utm_medium=feed\u0026utm_campaign=remote-product-jobs",
   "niche": "ai-agents"
  },
  {
@@ -806,7 +842,7 @@
   "pain": "Simplifying the complexities of healthcare by building systems that multiply human efforts across disparate systems.",
   "audience": "Healthcare providers and developers building health insurance systems.",
   "paySignal": "The need to build systems that 'multiply human efforts' implies a high cost associated with manual integration.",
-  "source": "https://weworkremotely.com/remote-jobs/clover-health-senior-software-developer-interoperability?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+  "source": "https://weworkremotely.com/remote-jobs/clover-health-senior-software-developer-interoperability?utm_source=rss\u0026utm_medium=feed\u0026utm_campaign=remote-full-stack-programming-jobs",
   "niche": "healthcare"
  },
  {
@@ -815,7 +851,7 @@
   "pain": "Companies need reliable, scalable agentic experiences to drive growth and retention across various activation channels.",
   "audience": "Growth and retention teams in B2B SaaS companies.",
   "paySignal": "The role is specifically focused on owning the product strategy for Agentic Activation.",
-  "source": "https://weworkremotely.com/remote-jobs/livekit-senior-finance-analytics-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+  "source": "https://weworkremotely.com/remote-jobs/livekit-senior-finance-analytics-engineer?utm_source=rss\u0026utm_medium=feed\u0026utm_campaign=remote-devops-sysadmin-jobs",
   "niche": "ai-agents"
  },
  {
@@ -828,21 +864,21 @@
   "niche": "ai-agents"
  },
  {
-  "title": "Enterprise Knowledge Graph & Agent Platform",
+  "title": "Enterprise Knowledge Graph \u0026 Agent Platform",
   "score": 8,
   "pain": "Enterprises struggle to find, use, and act on knowledge scattered across unstructured and structured data.",
   "audience": "Enterprise Employees and Knowledge Managers",
   "paySignal": "Glean is positioned as the 'Work AI platform' providing the infrastructure to govern and scale AI agents.",
-  "source": "https://weworkremotely.com/remote-jobs/glean-strategic-solutions-engineer-east?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+  "source": "https://weworkremotely.com/remote-jobs/glean-strategic-solutions-engineer-east?utm_source=rss\u0026utm_medium=feed\u0026utm_campaign=remote-customer-support-jobs",
   "niche": "ai-agents"
  },
  {
-  "title": "Endpoint Automation & Configuration-as-Code Platform",
+  "title": "Endpoint Automation \u0026 Configuration-as-Code Platform",
   "score": 8,
   "pain": "Managing endpoint reliability, patching, and application delivery across complex Windows environments is manual and unreliable.",
   "audience": "Enterprise platform engineering teams managing Windows endpoints.",
   "paySignal": "The role explicitly seeks to build automation that reduces recurring work.",
-  "source": "https://weworkremotely.com/remote-jobs/dropbox-senior-corporate-enterprise-platform-engineer-windows?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+  "source": "https://weworkremotely.com/remote-jobs/dropbox-senior-corporate-enterprise-platform-engineer-windows?utm_source=rss\u0026utm_medium=feed\u0026utm_campaign=remote-devops-sysadmin-jobs",
   "niche": "devtools"
  },
  {
@@ -873,7 +909,7 @@
   "niche": "healthcare"
  },
  {
-  "title": "Life Sciences Market Access & Pricing Platform",
+  "title": "Life Sciences Market Access \u0026 Pricing Platform",
   "score": 8,
   "pain": "Life Sciences manufacturers face complexity in digitalizing market access, managing pricing, and navigating labor-intensive commercialization hurdles.",
   "audience": "Market Access and Commercialization Leaders in the pharmaceutical industry.",
@@ -923,7 +959,7 @@
   "pain": "Teams lack unified visibility across disparate data sources, making it difficult to see, understand, and act on all data, especially when integrating AI into observability.",
   "audience": "SaaS Companies, Observability Teams, Data Science Teams",
   "paySignal": "Grafana Cloud is explicitly designed to bring 'AI to observability and observability to AI, giving teams (and their agents) unified visibility'.",
-  "source": "https://weworkremotely.com/remote-jobs/grafana-labs-product-marketing-operations-manager-uk-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+  "source": "https://weworkremotely.com/remote-jobs/grafana-labs-product-marketing-operations-manager-uk-remote?utm_source=rss\u0026utm_medium=feed\u0026utm_campaign=remote-product-jobs",
   "niche": "ai-agents"
  },
  {
@@ -956,14 +992,14 @@
  {
   "title": "Consulting Project Operations Management Tool",
   "score": 8,
-  "pain": "Managing the operational side of consulting projects\u2014ensuring proper scoping, scheduling, tracking, and billing across multiple consultants.",
+  "pain": "Managing the operational side of consulting projects—ensuring proper scoping, scheduling, tracking, and billing across multiple consultants.",
   "audience": "Consulting Firms and Professional Services",
   "paySignal": "The need for an Engagement Manager to 'build how this works' suggests current operational methods are fragmented.",
   "source": "https://remoteOK.com/remote-jobs/remote-engagement-manager-emea-clickhouse-1138471",
   "niche": "other"
  },
  {
-  "title": "Growth Marketing Budget & Pacing Platform",
+  "title": "Growth Marketing Budget \u0026 Pacing Platform",
   "score": 8,
   "pain": "Owning the paid marketing budget model, tracking pacing weekly, and ensuring core metrics are trustworthy requires complex data management.",
   "audience": "Growth Marketing Teams",
@@ -990,7 +1026,7 @@
   "niche": "finance-smb"
  },
  {
-  "title": "Enterprise Campaign & Demand Engine",
+  "title": "Enterprise Campaign \u0026 Demand Engine",
   "score": 8,
   "pain": "Marketing teams struggle to execute integrated, multi-channel campaigns and effectively nurture high-fit contacts through complex sales motions.",
   "audience": "SaaS companies and B2B marketers focused on enterprise demand generation.",
