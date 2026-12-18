@@ -81,6 +81,15 @@
   "niche": "ai-agents"
  },
  {
+  "title": "Agentic UX Automation Platform",
+  "score": 9,
+  "pain": "Growth teams struggle to scale user experience optimization and conversion rate improvements without manual intervention.",
+  "audience": "Growth and conversion specialists at tech companies",
+  "paySignal": "Explicitly states 'You won't do this work by hand. You'll do it with agents.'",
+  "source": "https://remoteOK.com/remote-jobs/remote-agentic-growth-conversion-specialist-remote-decile-group-1139067",
+  "niche": "ai-agents"
+ },
+ {
   "title": "AI Revenue Operations Automation Platform",
   "score": 9,
   "pain": "Revenue operations teams struggle with inefficient AI tooling that doesn't integrate well with existing CRM and analytics platforms.",
@@ -708,6 +717,15 @@
   "audience": "CEOs and senior business leaders.",
   "paySignal": "The critique suggests a need for tools that prevent extractive, long-term damage.",
   "source": "https://news.ycombinator.com/item?id=50732902",
+  "niche": "ai-agents"
+ },
+ {
+  "title": "AI-Powered Personal Finance Tracker",
+  "score": 8,
+  "pain": "Individuals struggle to manage multi-currency net worth tracking with spreadsheet-based tools that lack automation and privacy.",
+  "audience": "Personal finance managers, expatriates, and individuals tracking complex financial portfolios across multiple currencies.",
+  "paySignal": "The creator is making it a paid app and emphasizes privacy with encrypted browser-based storage.",
+  "source": "https://news.ycombinator.com/item?id=50940907",
   "niche": "ai-agents"
  },
  {
