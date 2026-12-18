@@ -1,6 +1,6 @@
 # Privacy Policy — Give Me Ideas (Devvit app)
 
-*Last updated: 2026-12-16*
+*Last updated: 2026-12-17*
 
 Give Me Ideas is a Reddit app that displays business opportunities mined from
 public posts. It is operated by cyberity.ca.
@@ -11,8 +11,9 @@ public posts. It is operated by cyberity.ca.
   cards are tapped, plus a daily view count. These are anonymous tallies —
   we do not store your username, user ID, or anything identifying you.
 - **Niche requests**: if you submit a "request a niche" form, the text you
-  typed is stored and posted as a public comment on the post by the app.
-  Do not include personal information in requests.
+  typed is stored as an anonymous tally for the app's moderators. It is
+  never posted publicly or attributed to you. Do not include personal
+  information in requests.
 
 ## What we do not collect
 
