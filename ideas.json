@@ -720,6 +720,24 @@
   "niche": "ai-agents"
  },
  {
+  "title": "AI-Driven Cloud QA Automation Platform",
+  "score": 8,
+  "pain": "Software companies struggle with manual testing and flaky test suites that slow down deployment cycles and increase regression risks.",
+  "audience": "Cloud QA engineers and DevOps teams at SaaS and tech companies",
+  "paySignal": "The role explicitly states they need to build automation that catches problems before customers do and reduce human effort in regression detection",
+  "source": "https://weworkremotely.com/remote-jobs/clickhouse-cloud-qa-engineer?utm_source=rss\u0026utm_medium=feed\u0026utm_campaign=remote-full-stack-programming-jobs",
+  "niche": "devtools"
+ },
+ {
+  "title": "AI-Powered Form and Data Collection Platform",
+  "score": 8,
+  "pain": "Businesses struggle with inefficient data collection processes that require manual spreadsheet management and lack proper version control and security features.",
+  "audience": "B2B companies and organizations needing secure, immutable data collection tools with advanced form capabilities",
+  "paySignal": "The author built a self-hosted and EU sovereign SaaS solution with features like revision control, digital signing, and document integration, indicating a market need for such functionality",
+  "source": "https://news.ycombinator.com/item?id=50951319",
+  "niche": "ai-agents"
+ },
+ {
   "title": "AI-Powered Personal Finance Tracker",
   "score": 8,
   "pain": "Individuals struggle to manage multi-currency net worth tracking with spreadsheet-based tools that lack automation and privacy.",
