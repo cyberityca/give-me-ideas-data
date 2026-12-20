@@ -720,6 +720,24 @@
   "niche": "ai-agents"
  },
  {
+  "title": "AI-Driven Platform Trust \u0026 Safety Management",
+  "score": 8,
+  "pain": "Companies lack automated systems to manage trust and safety for AI agents and developers using their platforms, leading to potential security breaches and compliance risks.",
+  "audience": "Platform providers and tech companies building AI infrastructure",
+  "paySignal": "Docker is actively hiring for a Director of Trust \u0026 Safety to manage these risks at scale",
+  "source": "https://weworkremotely.com/remote-jobs/docker-director-trust-safety?utm_source=rss\u0026utm_medium=feed\u0026utm_campaign=remote-devops-sysadmin-jobs",
+  "niche": "devtools"
+ },
+ {
+  "title": "Custom Recurring Invoice Management Platform",
+  "score": 8,
+  "pain": "Small business owners struggle to find invoice management tools that support custom recurring schedules like quarterly or every 4 months.",
+  "audience": "Small business owners and freelancers using accounting software for invoicing",
+  "paySignal": "The user specifically mentions being a long-term FreshBooks user who is frustrated with constant price increases and outages, and is actively looking for alternatives",
+  "source": "https://news.ycombinator.com/item?id=50971843",
+  "niche": "finance-smb"
+ },
+ {
   "title": "AI-Driven Cloud QA Automation Platform",
   "score": 8,
   "pain": "Software companies struggle with manual testing and flaky test suites that slow down deployment cycles and increase regression risks.",
