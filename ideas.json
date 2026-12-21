@@ -720,6 +720,33 @@
   "niche": "ai-agents"
  },
  {
+  "title": "AI-Driven Experience Delivery Platform",
+  "score": 8,
+  "pain": "Organizations struggle to deliver consistent, automated user experiences at scale without manual intervention.",
+  "audience": "Enterprise clients using Nexthink XMO services",
+  "paySignal": "Explicit mention of needing to implement and drive XLAs (Experience Level Agreements) towards desired outcomes.",
+  "source": "https://remoteOK.com/remote-jobs/remote-nexthink-experience-delivery-lead-unisys-1139326",
+  "niche": "ai-agents"
+ },
+ {
+  "title": "AI-Enhanced Spreadsheet Scripting Language",
+  "score": 8,
+  "pain": "Users need a modern, code-based alternative to VBA for spreadsheet automation that's easier to use than traditional programming languages.",
+  "audience": "Business professionals and developers who rely on Excel for critical operations but struggle with VBA's complexity and limitations.",
+  "paySignal": "The author spent 13 years building a custom solution (OMX) and explicitly states they're replacing VBA with a better coding wrap for spreadsheets.",
+  "source": "https://news.ycombinator.com/item?id=50987275",
+  "niche": "devtools"
+ },
+ {
+  "title": "AI-Powered Tax Preparation Service",
+  "score": 8,
+  "pain": "Individuals and small businesses spend significant time and money on tax preparation when AI could automate this process effectively.",
+  "audience": "Individuals and small business owners who currently hire CPAs or use complex tax software",
+  "paySignal": "The author explicitly states they plan to 'fire' their CPA and switch to AI for tax preparation",
+  "source": "https://news.ycombinator.com/item?id=50978170",
+  "niche": "ai-agents"
+ },
+ {
   "title": "AI-Driven Platform Trust \u0026 Safety Management",
   "score": 8,
   "pain": "Companies lack automated systems to manage trust and safety for AI agents and developers using their platforms, leading to potential security breaches and compliance risks.",
