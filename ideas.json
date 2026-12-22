@@ -720,6 +720,15 @@
   "niche": "ai-agents"
  },
  {
+  "title": "Open-Source Lead Generation Platform",
+  "score": 8,
+  "pain": "Sales teams pay expensive monthly fees for lead generation tools that often deliver poor-quality leads and lack transparency.",
+  "audience": "Sales professionals and B2B marketers",
+  "paySignal": "The creator built an open-source alternative to replace paid tools",
+  "source": "https://news.ycombinator.com/item?id=50998757",
+  "niche": "other"
+ },
+ {
   "title": "AI-Driven Experience Delivery Platform",
   "score": 8,
   "pain": "Organizations struggle to deliver consistent, automated user experiences at scale without manual intervention.",
