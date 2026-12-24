@@ -720,6 +720,15 @@
   "niche": "ai-agents"
  },
  {
+  "title": "Automated Infrastructure Monitoring Platform",
+  "score": 8,
+  "pain": "Companies struggle with maintaining comprehensive monitoring coverage across mixed Windows/Linux environments due to manual configuration and lack of automation.",
+  "audience": "IT operations teams, system administrators, DevOps engineers",
+  "paySignal": "The role explicitly requires someone to maintain and administer Nagios XI platform, indicating existing investment in monitoring tools but a need for better automation and scalability.",
+  "source": "https://remoteOK.com/remote-jobs/remote-monitoring-engineer-unisys-1139430",
+  "niche": "ops-tools"
+ },
+ {
   "title": "Automated Payroll Processing Platform",
   "score": 8,
   "pain": "Companies struggle with manual payroll administration using spreadsheets and multiple systems, leading to errors and time-consuming processes.",
