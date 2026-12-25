@@ -720,6 +720,33 @@
   "niche": "ai-agents"
  },
  {
+  "title": "Cross-Team Delivery Planning Platform",
+  "score": 8,
+  "pain": "Product managers lack visibility into cross-team dependencies and delivery plans, leading to missed milestones and coordination failures.",
+  "audience": "Product managers, program managers, and engineering leaders coordinating across multiple teams",
+  "paySignal": "The role explicitly requires ownership of cross-team delivery planning and dependency mapping",
+  "source": "https://remoteOK.com/remote-jobs/remote-program-manager-shop-builder-xsolla-1139509",
+  "niche": "other"
+ },
+ {
+  "title": "AI-Powered HR Operations Automation Platform",
+  "score": 8,
+  "pain": "HR teams spend excessive time on manual, repetitive tasks like onboarding, system integrations, and project management instead of focusing on strategic initiatives.",
+  "audience": "HR professionals, People Operations specialists, and HR leaders in large enterprises",
+  "paySignal": "The role explicitly mentions needing to simplify, automate, and improve the employee experience, indicating a clear need for such a solution",
+  "source": "https://remoteOK.com/remote-jobs/remote-senior-people-operations-specialist-model-n-1139475",
+  "niche": "ai-agents"
+ },
+ {
+  "title": "AI-Powered Spreadsheet Scripting Language",
+  "score": 8,
+  "pain": "Users struggle to automate complex spreadsheet tasks that require custom logic and integration, leading to time-consuming manual work.",
+  "audience": "Business professionals, data analysts, and finance teams who rely heavily on spreadsheets for complex operations",
+  "paySignal": "The author spent 13 years building a successor to Excel VBA, indicating a strong market need for better spreadsheet automation tools",
+  "source": "https://news.ycombinator.com/item?id=51046065",
+  "niche": "ai-agents"
+ },
+ {
   "title": "Automated Infrastructure Monitoring Platform",
   "score": 8,
   "pain": "Companies struggle with maintaining comprehensive monitoring coverage across mixed Windows/Linux environments due to manual configuration and lack of automation.",
