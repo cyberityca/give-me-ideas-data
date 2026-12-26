@@ -720,6 +720,15 @@
   "niche": "ai-agents"
  },
  {
+  "title": "AI-Powered Spreadsheet Agent Platform",
+  "score": 8,
+  "pain": "Data analysts and developers need to integrate AI capabilities into spreadsheets for automated reasoning, data manipulation, and tool chaining without complex external dependencies.",
+  "audience": "Data analysts, developers, and power users who work with spreadsheets and want AI assistance",
+  "paySignal": "The author describes building a system that would be valuable to others, indicating a real need",
+  "source": "https://news.ycombinator.com/item?id=51054217",
+  "niche": "devtools"
+ },
+ {
   "title": "Cross-Team Delivery Planning Platform",
   "score": 8,
   "pain": "Product managers lack visibility into cross-team dependencies and delivery plans, leading to missed milestones and coordination failures.",
