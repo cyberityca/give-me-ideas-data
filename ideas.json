@@ -720,13 +720,22 @@
   "niche": "ai-agents"
  },
  {
+  "title": "Modular AI Micro-Tool Hub for Non-Technical Users",
+  "score": 8,
+  "pain": "Non-technical users struggle to automate routine tasks due to the complexity of existing tools like n8n or Zapier.",
+  "audience": "Small business owners and everyday workers who need automation but lack technical skills.",
+  "paySignal": "The builder is raising $10,000 in funding to develop the platform, indicating strong market demand.",
+  "source": "https://news.ycombinator.com/item?id=51065358",
+  "niche": "ai-agents"
+ },
+ {
   "title": "AI-Powered Spreadsheet Agent Platform",
   "score": 8,
-  "pain": "Data analysts and developers need to integrate AI capabilities into spreadsheets for automated reasoning, data manipulation, and tool chaining without complex external dependencies.",
-  "audience": "Data analysts, developers, and power users who work with spreadsheets and want AI assistance",
-  "paySignal": "The author describes building a system that would be valuable to others, indicating a real need",
-  "source": "https://news.ycombinator.com/item?id=51054217",
-  "niche": "devtools"
+  "pain": "Users spend weeks setting up and maintaining expensive spreadsheet solutions that still lack basic functionality like offline support and mobile interfaces.",
+  "audience": "Professionals who rely on spreadsheets for data tracking and management",
+  "paySignal": "The user paid $20 for a subscription and spent weeks fixing bugs",
+  "source": "https://news.ycombinator.com/item?id=51063255",
+  "niche": "ai-agents"
  },
  {
   "title": "Cross-Team Delivery Planning Platform",
